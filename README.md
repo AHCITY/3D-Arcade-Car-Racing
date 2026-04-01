@@ -4,13 +4,15 @@ ArtBlendr is an experimental game project currently in its early asset collectio
 
 ## Project Structure
 
-The project follows an organized asset-based structure:
+The project follows a granular asset-based structure:
 
 - `assets/`
     - `images/`: Concept art, textures, and UI elements.
+        - `concepts/`: Initial design drafts and interface concepts.
     - `models/`: 3D models and related assets (GLB/GLTF/OBJ).
+        - `vehicles/`: 3D vehicle models.
 
 ## Current Assets
 
-- **Terminal Concept**: A futuristic terminal/workspace interface design (located in `assets/images/terminal-concept.png`).
-- **Rayfield Caliburn**: A high-fidelity futuristic vehicle model (located in `assets/models/rayfield_caliburn.glb`).
+- **Terminal Concept**: A futuristic terminal/workspace interface design (located in `assets/images/concepts/terminal-concept.png`).
+- **Rayfield Caliburn**: A high-fidelity futuristic vehicle model (located in `assets/models/vehicles/rayfield-caliburn.glb`).
