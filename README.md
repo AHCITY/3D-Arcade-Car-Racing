@@ -12,5 +12,5 @@ The project follows an organized asset-based structure:
 
 ## Current Assets
 
-- **Terminal Concept**: A futuristic terminal/workspace interface design (located in `assets/images/terminal-concept.png`).
-- **Rayfield Caliburn**: A high-fidelity futuristic vehicle model (located in `assets/models/rayfield_caliburn.glb`).
+- **Terminal Concept**: A futuristic terminal/workspace interface design (located in `assets/images/concepts/terminal-concept.png`).
+- **Rayfield Caliburn**: A high-fidelity futuristic vehicle model (located in `assets/models/vehicles/rayfield-caliburn.glb`).
